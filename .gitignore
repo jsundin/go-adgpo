@@ -1,0 +1,4 @@
+*.ccache
+flightrecorder*.json
+go-adgpo
+go-adgpo.exe
